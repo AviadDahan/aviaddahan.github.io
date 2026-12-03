@@ -62,3 +62,9 @@ defaults:
       type: "pages"
     values:
       layout: page
+  # Search Console verification token: keep it served, but out of the sitemap
+  # (a one-line page listed there gets reported as a soft 404).
+  - scope:
+      path: "google3b13185b11d182c5.html"
+    values:
+      sitemap: false
