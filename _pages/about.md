@@ -2,6 +2,9 @@
 layout: about
 title: About
 permalink: /
+redirect_from:
+  - /cv/
+  - /publications/
 profile:
   image: profile.jpg
   position: Generative AI Researcher, Audio-Video Personalization & Generation

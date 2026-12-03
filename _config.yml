@@ -22,9 +22,9 @@ highlighter: rouge
 # Includes & Excludes
 include:
   - "_pages"
-  - "Aviad dahan - CV-2025-latest.pdf"
 exclude:
   - CLAUDE.md
+  - "*.pdf"
   - preview.html
   - design-option-*.html
   - _design-previews
@@ -38,6 +38,7 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
   - jekyll-seo-tag
+  - jekyll-redirect-from
 
 # Social links
 scholar_userid: 6OxJ6hIAAAAJ
